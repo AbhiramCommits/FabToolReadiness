@@ -119,7 +119,14 @@ Build and publish the dashboard with
 
 ## Screenshots
 
-> Placeholder: insert screenshots of the Excel tracker here (Summary KPIs
-> and charts, Reorder Tracker conditional formatting, Training Tracker
-> expiry highlighting, At-Risk Tools ranking) and of the Tableau dashboard
-> built on `exports/tableau/`.
+The Excel tracker, rebuilt for the date of the results above (2026-09-29) and
+rendered with LibreOffice. The totals match; one tool counts as critical instead
+of at-risk (20 and 100 here, 19 and 101 above).
+
+![Summary sheet with KPIs and charts](docs/screenshots/summary.png)
+
+![Reorder Tracker with stockouts in red](docs/screenshots/reorder-tracker.png)
+
+![Training Tracker with expiring certifications](docs/screenshots/training-tracker.png)
+
+![At-Risk Tools ranking](docs/screenshots/at-risk-tools.png)
